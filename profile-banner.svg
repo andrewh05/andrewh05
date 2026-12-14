@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-labelledby="title desc">
+  <title id="title">Andrew Haddad</title>
+  <desc id="desc">Software development for point-of-sale, web, and mobile.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0c1728"/><stop offset="1" stop-color="#173643"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#81b9c4" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="320" rx="24" fill="url(#background)"/>
+  <rect x="800" y="22" width="278" height="276" rx="14" fill="url(#grid)"/>
+  <g fill="none" stroke="#65e5c3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+    <rect x="858" y="90" width="162" height="140" rx="16" stroke-opacity=".38"/>
+    <path d="m904 144 23 17-23 17m43 0h28"/>
+  </g>
+  <rect x="66" y="70" width="44" height="5" rx="2.5" fill="#65e5c3"/>
+  <text x="66" y="126" fill="#91e9d4" font-family="monospace" font-size="18" letter-spacing="3">SOFTWARE DEVELOPMENT</text>
+  <text x="63" y="201" fill="#f3f8fb" font-family="system-ui, sans-serif" font-size="67" font-weight="700">Andrew Haddad</text>
+  <text x="67" y="253" fill="#bcd1db" font-family="system-ui, sans-serif" font-size="24">Point-of-sale systems · Web · Mobile</text>
+</svg>
